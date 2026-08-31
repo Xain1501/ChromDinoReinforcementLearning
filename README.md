@@ -2,7 +2,7 @@
 
 A reinforcement learning project where an AI agent learns to play the Chrome Dino game using computer vision, OCR, and automated keyboard controls.
 
-## Overview.
+## Overview...
 
 This project creates a custom Gymnasium environment for the Chrome Dino game and trains an AI agent to play automatically using reinforcement learning.
 
